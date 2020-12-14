@@ -23,4 +23,4 @@ The least you need to know is python. You don't need to know front-end developme
 
 So lets get started!
 
-[Lesson 1](https://github.com/bbdev18/Learn_Django_10_Min/wiki/Lesson-1:-Setup-Environment---%22Lift-Off%22)
+[Lesson 1: Setup Environment "Lift Off"](https://github.com/bbdev18/Learn_Django_10_Min/wiki/Lesson-1:-Setup-Environment---%22Lift-Off%22)
