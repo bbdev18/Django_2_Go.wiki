@@ -1,10 +1,4 @@
-# CRM Project
-
-Link for Dennis Ivy Youtube Crashcourse: 
-
-[Link](https://www.youtube.com/watch?v=xv_bwpA_aEA&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO)
-
-## Lesson 1 - Setup of django
+## Lesson 1: Setup Environment   "Lift Off"
 
 -1 Optionally create a virtual environment in your desired venv directory:
 
