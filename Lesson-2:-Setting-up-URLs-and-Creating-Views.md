@@ -12,7 +12,7 @@ Link for Dennis Ivy Youtube Crashcourse:
 This is a hack way of using `urls.py` with the following code:
 ```python
 from django.contrib import admin
-from django.urls import path, include
+from django.urls import path
 from django.http import HttpResponse
 
 def home(request):
