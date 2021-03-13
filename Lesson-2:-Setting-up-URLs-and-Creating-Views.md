@@ -8,14 +8,32 @@ Link for Dennis Ivy Youtube Crashcourse:
 ***
 ## Lesson 2: Setting up urls and creating views
 
-1. Hack way of using `urls.py`, create two views:
-- add: 
+### Using the `urls.py` To Run HTML
+This is a hack way of using `urls.py` with the following code:
+```python
+from django.contrib import admin
+from django.urls import path, include
+from django.http import HttpResponse
+
+def home(request):
+	return HttpResponse('bismillah')
+
+def contact(request):
+	return HttpResponse('Sabuhul Khayr')
+
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('',home),
+    path('about/',contact),
+]
+
+```
+So what we did was create two views in `project/urls.py` and added: 
 
 `from django.http import HttpResponse`
 
-Then below that:
-
-This function needs to take in a request, and returns a http response, and lets just a string to return
+Then below that the functions need to take in a request, and returns a http response, and returns a string
 
 ```
 def home(request):
@@ -25,12 +43,13 @@ def contact(request):
 	return HttpResponse('Sabuhul Khayr')
 ```
 
-2. Now back in `urls.py` we are going to add a new path to the list,
-and in the path we need to connect that path to a view (function)
+Then we added a new path to the list, and in the path we needed to connect that path to a view (function)
 
 `urlpatterns = [...,path('',home),path('about/',contact),]`
 
-3. Now run the server and check you understand how those urls are displayed
+Now run the server and check you understand how those urls are displayed
+
+## Using the App To Run HTML
 
 4. Delete those now in the urlpatterns and the functions(views) from `urls.py` file and copy HttpResponse lib
 
