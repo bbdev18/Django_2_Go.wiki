@@ -56,7 +56,7 @@ Now run the server and check you understand how those urls are displayed
 5. Now go to you your, accounts folder, and we want to put in the `accounts/views.py` file those two functions home and contact, 
 we also need to create a `urls.py` file in accounts app folder
 
-6. Now we want to use this unique `/accounts/urls.py` file to not the main one
+6. Now we want to use this unique `/accounts/urls.py` file, not the main one
 
 7. Copy everything from `project/urls.py` except the imports, and past to `accounts/urls.py`
 
@@ -69,7 +69,7 @@ we also need to create a `urls.py` file in accounts app folder
 
 
 10. Next we need to import the accounts/views.py into the accounts/urls.py file using the base import command:
-from . import views
+`from . import views`
 
 11. Now updated our `urlpatterns`, we need our pattern and associated views_functions:
 ```
