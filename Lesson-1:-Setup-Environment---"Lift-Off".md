@@ -14,19 +14,13 @@
 
 2. Go to file you want project to be stored, then create the project:
 
-`django-admin startproject crm02`
+`django-admin startproject projname`
 
 3. Start server now with:
 
 `python manage.py runserver`
 
-4. Create a app:
+4. Create a superuser/admin:
 
-`python manage.py startapp accounts`
-
-5. Tell project about new app:
-
-- In settings.py under INSTALLED_APPS =
-
-`[... 'accounts',]`
+`python manage.py createsuperuser`
 
