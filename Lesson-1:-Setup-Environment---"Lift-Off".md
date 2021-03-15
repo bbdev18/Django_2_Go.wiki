@@ -22,9 +22,5 @@
 
 `python manage.py createsuperuser`
 
-## Optional:
 
-Optionally create a virtual environment in your desired venv directory:
-
-`python -m venv vname`
 
