@@ -27,15 +27,15 @@ from django.http import HttpResponse
 def homePage(request):
 	return HttpResponse('homePage')
 
-def Page1(request):
-	return HttpResponse('Page1')
+def page1(request):
+	return HttpResponse('page1')
 
 #1 added two paths home and contact
 #2 added include(appname.urls)
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('',homePage),
-    path('Page1/',Page1),
+    path('page1/',page1),
     path('', include('appname.urls')),
 ]
 ```
