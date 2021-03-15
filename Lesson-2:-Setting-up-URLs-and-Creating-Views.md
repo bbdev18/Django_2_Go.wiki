@@ -1,6 +1,3 @@
-# Djang2Go
-
-***
 ## Lesson 2: Setting up urls and creating views
 
 ### Using the `urls.py` To Run HTML
