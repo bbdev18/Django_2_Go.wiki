@@ -12,6 +12,25 @@
 
 `django-admin startproject projname`
 
+This will create the following folder structure:
+
+```
+projname:
+- manage.py
+
+- projname:
+
+  - wsgi.py
+
+  - urls.py
+
+  - settings.py
+
+  - asgi.py
+```
+
+We only going to be using `urls.py` for now to get started!
+
 3. Start server now with:
 
 `python manage.py runserver`
