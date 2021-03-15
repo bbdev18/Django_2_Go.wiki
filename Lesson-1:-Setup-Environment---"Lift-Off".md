@@ -22,5 +22,7 @@
 
 4. Create a superuser/admin:
 
+`python manage.py migrate`
+
 `python manage.py createsuperuser`
 
