@@ -1,5 +1,12 @@
 # Optional Features
 
+## Virtual Environment
+
+Optionally create a virtual environment in your desired venv directory:
+
+`python -m venv vname`
+
+
 ## Creating an App To Run HTML
 
 In your Django terminal type the followin:
