@@ -1,9 +1,5 @@
 ## Lesson 1: Setup Environment   "Lift Off"
 
--1 Optionally create a virtual environment in your desired venv directory:
-
-`python -m venv chpc01`
-
 0. Install django:
  
 `pip install django`
@@ -25,4 +21,10 @@
 `python manage.py migrate`
 
 `python manage.py createsuperuser`
+
+## Optional:
+
+Optionally create a virtual environment in your desired venv directory:
+
+`python -m venv vname`
 
