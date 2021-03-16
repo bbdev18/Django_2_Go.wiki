@@ -46,7 +46,7 @@ It should look something like this:
 ![image](https://user-images.githubusercontent.com/63326895/111281315-780e4a80-8645-11eb-87c1-e9e313d4d8f6.png)
 
 
-Now go to your browser and enter the following IP address `http://127.0.0.1:8000/` and you should see the following:
+Now go to your browser and enter the following IP address `http://127.0.0.1:8000/` or `localhost:8000/` and you should see the following:
 
 ![image](https://user-images.githubusercontent.com/63326895/111280779-e30b5180-8644-11eb-8e85-02bdefce0735.png)
 
