@@ -157,8 +157,40 @@ Take this code and paste it just below the `<p> Django 2 Go - Paragraph Text </p
 
 ![image](https://user-images.githubusercontent.com/63326895/111282330-8d37a900-8646-11eb-901a-f72596132eb2.png)
 
-
 Ok so it seems more text was added but it does not look very nice! Yes, that is because we need to tell the HTML page to use the Bootstrap libraries.
 
+To do that go to the following link:
+
+https://www.bootstrapcdn.com/
+
+and then copy the CSS link (we won't need the JavaScript one for now):
+
+![image](https://user-images.githubusercontent.com/63326895/111283674-0be11600-8648-11eb-993a-1ab2ce8bdcdb.png)
+
+
+`<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">`
+
+Now take this link and paste it right under: `<title>Django 2 Go - Title</title>`:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Django 2 Go - Title</title>
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+
+</head>
+<body>
+...
+```
+
+
+You can also delete these lines as we won't be needing them anymore:
+
+```html
+ <h1> Django 2 Go - Header </h1>
+ <p> Django 2 Go - Paragraph Text </p>
+```
 
 
