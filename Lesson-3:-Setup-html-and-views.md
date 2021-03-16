@@ -1,6 +1,10 @@
-# CRM Crash Course
+# Setup html and views
 
-Link for Dennis Ivy Youtube Crashcourse: 
+Now we came to the frontend section of the creating our first website.
+
+There are many ways to do this, but again following this tutorial is the quickest way to get up and running. Note, for more involved sites there a slightly different way which we will cover in other lessons.
+
+First thing we have to is create an html file, let us call it `main.html` and place in your `projnxl
 
 [Link](https://www.youtube.com/watch?v=xv_bwpA_aEA&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO)
 
