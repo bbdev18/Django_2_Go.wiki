@@ -14,7 +14,7 @@ Go to your terminal and install Django using the following steps:
 
 `django-admin`
 
-2. Go to file you want project to be stored, then create the project:
+2. Go to folder location you want project to be stored, then create the project by entering the following code:
 
 `django-admin startproject projname`
 
@@ -40,6 +40,11 @@ We only going to be using the `urls.py` and `settings.py` files for now to get s
 3. Start the server now with:
 
 `python .\manage.py runserver`
+
+It should look something like this:
+
+![image](https://user-images.githubusercontent.com/63326895/111281315-780e4a80-8645-11eb-87c1-e9e313d4d8f6.png)
+
 
 Now go to your browser and enter the following IP address `http://127.0.0.1:8000/` and you should see the following:
 
