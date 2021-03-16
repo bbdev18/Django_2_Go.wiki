@@ -1,12 +1,54 @@
 # Setup html and views
 
-Now we came to the frontend section of the creating our first website.
+Now we come to the frontend section of the creating our first website.
 
 There are many ways to do this, but again following this tutorial is the quickest way to get up and running. Note, for more involved sites there a slightly different way which we will cover in other lessons.
 
-First thing we have to is create an html file, let us call it `main.html` and place in your `projnxl
+First thing we have to is create an html file, let us call it `main.html` and place it in your `projname` folder so your folder/file structure should look like this:
 
-[Link](https://www.youtube.com/watch?v=xv_bwpA_aEA&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO)
+```python
+.../projname/
+- manage.py
+
+- db.sqlite3
+
+- main.html
+
+- projname/
+
+  - wsgi.py
+
+  - urls.py
+
+  - settings.py
+
+  - asgi.py
+```
+
+Now in the `main.html` file add the following code:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Django 2 Go - Title</title>
+</head>
+<body>
+ <h1> Django 2 Go - Header </h1>
+ <p> Django 2 Go - Paragraph Text </p>
+
+</body>
+</html>
+```
+
+
+
+This is a standard template that you can use for any frontend html page. Now run your server again and go to `localhost:8000/main` and you should see:
+![image](https://user-images.githubusercontent.com/63326895/111277582-4b583400-8641-11eb-8144-0d6ef7947407.png)
+
+
+
+[Bootstrap Layout Builder](https://www.layoutit.com/build)
 
 We are going to add some html to our project and render them out to our views
 We are also going to look at template inheritence, reuse sections of code like a navbar so we dont have to rebuild in each template...just input into our main template and reuse it
