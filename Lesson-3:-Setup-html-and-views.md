@@ -193,4 +193,9 @@ You can also delete these lines as we won't be needing them anymore:
  <p> Django 2 Go - Paragraph Text </p>
 ```
 
+Now refresh your `localhost:8000/main` page and you should see:
+
+![image](https://user-images.githubusercontent.com/63326895/111284568-e56faa80-8648-11eb-9254-0fa077c598a4.png)
+
+
 
