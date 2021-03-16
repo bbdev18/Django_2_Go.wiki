@@ -39,6 +39,8 @@ We only going to be using the `urls.py` and `settings.py` files for now to get s
 
 `python manage.py migrate`
 
+Once you do this a new file called db.sqlite3 should be added. This file is your default database.
+
 And then create the supersuer/admin:
 
 `python manage.py createsuperuser`
