@@ -50,7 +50,7 @@ Now go to your browser and enter the following IP address `http://127.0.0.1:8000
 
 ![image](https://user-images.githubusercontent.com/63326895/111280779-e30b5180-8644-11eb-8e85-02bdefce0735.png)
 
-Note in the command line you use `python manage.py runserver` but in the PowerShell there is `.\` required before manage.py.
+> Note in the command line you use `python manage.py runserver` but in the PowerShell there is `.\` required before manage.py.
 
 
 4. Create a superuser/admin by first setting up the default sqlite database:
