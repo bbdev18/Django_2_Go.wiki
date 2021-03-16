@@ -197,5 +197,8 @@ Now refresh your `localhost:8000/main` page and you should see:
 
 ![image](https://user-images.githubusercontent.com/63326895/111284568-e56faa80-8648-11eb-9254-0fa077c598a4.png)
 
+Looks a lot better!
+
+In the next lesson we are going to personalize the page and some features!
 
 
