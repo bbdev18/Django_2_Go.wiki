@@ -70,6 +70,42 @@ urlpatterns = [
 ]
 ```
 
+We also need to add two more lines of code to the `settings.py` file as shown below:
+
+First at the top of the file under the `#3...` comment:
+
+```python
+from pathlib import Path
+#3 added below: import os 
+import os
+
+# Build paths inside the project like this: BASE_DIR / 'subdir'.
+BASE_DIR = Path(__file__).resolve().parent.parent
+```
+
+Then in the middle of the file by the `TEMPLATES` settings section:
+
+```python
+TEMPLATES = [
+    {
+        'BACKEND': 'django.template.backends.django.DjangoTemplates',
+#3 added below: os.path.join(BASE_DIR, '')
+        'DIRS': [os.path.join(BASE_DIR, '')],
+        'APP_DIRS': True,
+        'OPTIONS': {
+            'context_processors': [
+                'django.template.context_processors.debug',
+                'django.template.context_processors.request',
+                'django.contrib.auth.context_processors.auth',
+                'django.contrib.messages.context_processors.messages',
+            ],
+        },
+    },
+]
+```
+
+If you now run the `http://127.0.0.1:8000/main/` page it will not work as we have not developed the `main.html` file yet. That we will do in the next lesson.
+
 
 
 
