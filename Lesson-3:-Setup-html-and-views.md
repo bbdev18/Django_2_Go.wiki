@@ -44,8 +44,8 @@ Now in the `main.html` file add the following code:
 
 
 This is a standard template that you can use for any frontend html page. Now run your server again and go to `localhost:8000/main` and you should see:
-![image](https://user-images.githubusercontent.com/63326895/111277582-4b583400-8641-11eb-8144-0d6ef7947407.png)
 
+![image](https://user-images.githubusercontent.com/63326895/111277582-4b583400-8641-11eb-8144-0d6ef7947407.png)
 
 
 [Bootstrap Layout Builder](https://www.layoutit.com/build)
