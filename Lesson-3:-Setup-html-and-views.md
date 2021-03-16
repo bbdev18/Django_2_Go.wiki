@@ -53,7 +53,7 @@ You should see the following:
 
 ![image](https://user-images.githubusercontent.com/63326895/111281913-1c908c80-8646-11eb-8307-9c7570c079ff.png)
 
-This is a Bootstrap builder which allows you to add all kinds of features to your website. We won't go into much detail here as we will just use their default code for now. On that Bootstrap page click on the `Download` and copy and paste the HTML code pops up in the screen which should be:
+This is a Bootstrap builder which allows you to add all kinds of features to your website. We won't go into much detail here as we will just use their default code for now. On that Bootstrap page click on the `Download` button and copy and paste the HTML code that pops up in the screen which should be:
 
 ```html
 <div class="container-fluid">
@@ -152,6 +152,13 @@ This is a Bootstrap builder which allows you to add all kinds of features to you
 	</div>
 </div>
 ```
+
+Take this code and paste it just below the `<p> Django 2 Go - Paragraph Text </p>` line. Then run refresh your `localhost:8000/main` page again and you should see the following:
+
+![image](https://user-images.githubusercontent.com/63326895/111282330-8d37a900-8646-11eb-901a-f72596132eb2.png)
+
+
+Ok so it seems more text was added but it does not look very nice! Yes, that is because we need to tell the HTML page to use the Bootstrap libraries.
 
 
 
