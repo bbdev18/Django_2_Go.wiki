@@ -3,7 +3,7 @@
 ### Using the `urls.py` To Run HTML
 This is the simplest way of creating a very simple Django website. More involved sites require you create 'Apps'.
 
-In the file `urls.py` add the following code:
+In the file `urls.py` add the following code under the `#1...` comments are as shown:
 
 ```python
 from django.contrib import admin
@@ -36,8 +36,7 @@ And `localhost:8000/page1` and you should see:
 
 ![image](https://user-images.githubusercontent.com/63326895/111277993-bace2380-8641-11eb-9935-12916419d582.png)
 
-
-Now we are going to setup a proper frontend html. Do this we need to use the render return function. Add the following code under `#2` so your code should now look this in `urls.py`:
+Now we are going to setup a proper frontend html. Do this we need to use the render return function. Add the following code under `#2...` comments so your code should now look this in `urls.py`:
 
 ```python
 from django.contrib import admin
