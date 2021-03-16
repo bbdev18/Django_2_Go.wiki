@@ -14,11 +14,11 @@
 
 This will create the following folder structure:
 
-```
-projname:
+```python
+.../projname/
 - manage.py
 
-- projname:
+- projname/
 
   - wsgi.py
 
@@ -29,15 +29,17 @@ projname:
   - asgi.py
 ```
 
-We only going to be using `urls.py` for now to get started!
+We only going to be using the `urls.py` and `settings.py` files for now to get started!
 
-3. Start server now with:
+3. Start the server now with:
 
 `python manage.py runserver`
 
-4. Create a superuser/admin:
+4. Create a superuser/admin by first setting up the default sqlite database:
 
 `python manage.py migrate`
+
+And then create the supersuer/admin:
 
 `python manage.py createsuperuser`
 
