@@ -13,7 +13,7 @@ First let us change the color scheme and some text.
 				<p>
 					<a class="btn btn-primary btn-large btn-info" href="#">Learn more</a>
 				</p>
-			</div>
+	</div>
 ```
 
 So what we did was...
