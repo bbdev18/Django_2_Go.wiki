@@ -3,7 +3,7 @@
 ## Introduction
 This course is about Django 2 Go! Designed to get you up and running as soon as possible - under 10 minutes. This is not a typical Django course - I found you the quickest and easiest ways to get you going with Django, even if it is unconventional.
 
-# Vision
+## Vision
 
 The purpose of this wiki is to fast-track the ability for people to get started with using Django. I have done much research in a lot of tutorials, crash courses, and youtube videos. This wiki is a culmination of everything I have learnt about Django. I hope it will make your journey easier to use this great web framework.
 
