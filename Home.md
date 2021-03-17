@@ -1,4 +1,4 @@
-# Welcome to the Learn Django In 10 Minutes Course!
+# Welcome to Django 2 Go!
 
 ## Introduction
 This course is about learning Django in 10 minutes! It contains 10 lessons, with each lesson taking about 10 minutes for you to cover. 
