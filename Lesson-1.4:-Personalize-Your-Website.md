@@ -118,7 +118,7 @@ STATICFILES_DIRS = [
 ]
 
 ```
-Now if  you refresh you page you should get:
+Now if you refresh your page you should get:
 
 ![image](https://user-images.githubusercontent.com/63326895/111407330-557b4080-86dc-11eb-8292-e92605d400a9.png)
 
