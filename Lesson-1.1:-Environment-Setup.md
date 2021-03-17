@@ -10,9 +10,11 @@ Go to your terminal and install Django using the following steps:
 
 ![image](https://user-images.githubusercontent.com/63326895/111279934-e7833a80-8643-11eb-9f68-34ae32d8520c.png)
 
-1. In CMD prompt, check for:
+1. Check now that django is installed by entering the following in PowerShell:
 
 `django-admin`
+
+You should
 
 2. Go to folder location you want project to be stored, then create the project by entering the following code:
 
