@@ -1,6 +1,6 @@
-This is the simplest way of creating a very simple Django website. More involved sites require you create 'Apps'.
+So this lesson will show you the simplest way of creating a very simple Django website. There are better ways by creating 'Apps' but that is only for more involved sites.
 
-In the file `urls.py` add the following code under the `#1...` comments are as shown:
+Now, in the file `urls.py` add the following code under the `#1...` comments are as shown:
 
 ```python
 from django.contrib import admin
@@ -25,7 +25,7 @@ urlpatterns = [
 ]
 ```
 
-Now run the server and go to `localhost:8000` and you should see:
+Now in the PS run the server and go to `localhost:8000` and you should see:
 
 ![image](https://user-images.githubusercontent.com/63326895/111277942-ac800780-8641-11eb-8abe-ee6716c982c8.png)
 
@@ -33,7 +33,9 @@ And `localhost:8000/page1` and you should see:
 
 ![image](https://user-images.githubusercontent.com/63326895/111277993-bace2380-8641-11eb-9935-12916419d582.png)
 
-Now we are going to setup a proper frontend html. Do this we need to use the render return function. Add the following code under `#2...` comments so your code should now look this in `urls.py`:
+Now we are going to setup a frontend html. To do this we need to use the render return function. 
+
+So now add the following code under `#2...` comments so your code should now look this in `urls.py`:
 
 ```python
 from django.contrib import admin
@@ -67,9 +69,7 @@ urlpatterns = [
 ]
 ```
 
-We also need to add two more lines of code to the `settings.py` file as shown below:
-
-First at the top of the file under the `#3...` comment:
+We also need to add two more lines of code to the `settings.py`. First at the top of the file under the `#3...` comment:
 
 ```python
 from pathlib import Path
@@ -101,7 +101,13 @@ TEMPLATES = [
 ]
 ```
 
-If you now run the `http://127.0.0.1:8000/main/` page it will not work as we have not developed the `main.html` file yet. That we will do in the next lesson.
+
+***
+
+
+If you now run the `http://127.0.0.1:8000/main/` page it will not work as we have not developed the `main.html` file yet. That we will do in the next lesson. [Lesson 1.3: HTML Setup](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.3:-HTML-Setup)
+
+
 
 
 
