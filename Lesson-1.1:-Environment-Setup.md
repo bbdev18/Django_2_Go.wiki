@@ -48,7 +48,7 @@ We are only going to be using the `urls.py` and `settings.py` files for now to g
 
 It should look something like this:
 
-![image](https://user-images.githubusercontent.com/63326895/111281315-780e4a80-8645-11eb-87c1-e9e313d4d8f6.png)
+![image](https://user-images.githubusercontent.com/63326895/111446362-fbe33800-8714-11eb-90e0-8007810857da.png)
 
 Now go to your browser and enter the following IP address `http://127.0.0.1:8000/` or `localhost:8000/` and you should see the following:
 
