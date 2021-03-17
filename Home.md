@@ -1,7 +1,9 @@
 # Welcome to Django 2 Go!
 
 ## Introduction
-This course is about learning Django in 10 minutes! It contains 10 lessons, with each lesson taking about 10 minutes for you to cover. 
+This course is about Django 2 Go! Designed to get you up and running as soon as possible - under 10 minutes. This is not a typical Django course - I found you the quickest and easiest ways to get you going with Django, even if it is unconventional.
+
+# Vision
 
 The purpose of this wiki is to fast-track the ability for people to get started with using Django. I have done much research in a lot of tutorials, crash courses, and youtube videos. This wiki is a culmination of everything I have learnt about Django. I hope it will make your journey easier to use this great web framework.
 
@@ -15,14 +17,22 @@ Django is a web framework that is based on the Python programming language.
 ### So what will you do, and therefore learn?
 You will be creating a fully comprehensive website. That includes the front-end, back-end, database and services that makes everything work together. You will be learning about HTML, CSS, JavaScript, Bootstrap, SQL and of course Python. This is the power behind Django, as it covers all these aspects. 
 
-### What will the website do?
-It is a basic customer relationship management.
-
 ### What do you need to know?
 The least you need to know is python. You don't need to know front-end development but it would be useful.
 
-So lets get started!
+### What will the website do?
+The first lesson consists of 5 parts:
+1. Lesson 1.1: Environment Setup
+2. Lesson 1.2: URL & Views
+3. Lesson 1.3: HTML Setup
+4. Lesson 1.4: Personalize Your Website
+5. Lesson 1.5: Optional Features
+
+This is what you will create in the end:
 
 ![image](https://user-images.githubusercontent.com/63326895/111407330-557b4080-86dc-11eb-8292-e92605d400a9.png)
 
-[Lesson 1: Setup Environment "Lift Off"](https://github.com/bbdev18/Learn_Django_10_Min/wiki/Lesson-1:-Setup-Environment---%22Lift-Off%22)
+So lets get started!
+
+
+
