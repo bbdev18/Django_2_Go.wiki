@@ -17,11 +17,8 @@ First let us change the color scheme and some text:
 ```
 
 This gives us:
+
 ![image](https://user-images.githubusercontent.com/63326895/111406608-45af2c80-86db-11eb-9b00-fb6dde7ae5e0.png)
-
-
-So what we did was...
-
 
 
 Let us update the navbar and remove a lot of links so you are only left with:
@@ -50,6 +47,7 @@ This gives us:
 
 
 We can update the paragraph info:
+
 ```html
 <div class="row">
 		<div class="col-md-4">
@@ -80,6 +78,7 @@ We can update the paragraph info:
 ```
 
 This gives us:
+
 ![image](https://user-images.githubusercontent.com/63326895/111406708-7000ea00-86db-11eb-9db9-37fd0ddb3aaf.png)
 
 
@@ -123,7 +122,13 @@ Now if  you refresh you page you should get:
 
 ![image](https://user-images.githubusercontent.com/63326895/111407330-557b4080-86dc-11eb-8292-e92605d400a9.png)
 
-# Final Thoughts
+
+***
+
+This is it! I hope you were able to get everything working. If you want a copy of project code you can get it at the code repo:
+https://github.com/bbdev18/Django_2_Go
+
+All the best!
 
 
 
