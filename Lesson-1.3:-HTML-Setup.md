@@ -1,5 +1,3 @@
-# Setup html and views
-
 Now we come to the frontend section of the creating our first website.
 
 There are many ways to do this, but again following this tutorial is the quickest way to get up and running. Note, for more involved sites there a slightly different way which we will cover in other lessons.
