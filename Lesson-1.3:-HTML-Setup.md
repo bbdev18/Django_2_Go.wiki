@@ -1,8 +1,8 @@
-Now we come to the frontend section of the creating our first website.
+Now we come to the frontend section of creating our first website.
 
-There are many ways to do this, but again following this tutorial is the quickest way to get up and running. Note, for more involved sites there a slightly different way which we will cover in other lessons.
+There are many ways to do this, but again following this tutorial is the quickest way to get up and running. 
 
-First thing we have to is create an html file, let us call it `main.html` and place it in your `projname` folder so your folder/file structure should look like this:
+Firstly, we have to create an html file, let us call it `main.html` and place it in your `projname` folder so your folder/file structure should look like this:
 
 ```python
 .../projname/
@@ -39,7 +39,7 @@ Now in the `main.html` file add the following code:
 </html>
 ```
 
-This is a standard template that you can use for any frontend html page. Now run your server again and go to `localhost:8000/main` and you should see:
+This is a standard template that you can use for any frontend html page. Now run your server again in your PS and go to `localhost:8000/main` in your browser and you should see:
 
 ![image](https://user-images.githubusercontent.com/63326895/111277582-4b583400-8641-11eb-8144-0d6ef7947407.png)
 
@@ -151,11 +151,11 @@ This is a Bootstrap builder which allows you to add all kinds of features to you
 </div>
 ```
 
-Take this code and paste it just below the `<p> Django 2 Go - Paragraph Text </p>` line. Then run refresh your `localhost:8000/main` page again and you should see the following:
+Take this code and paste it just below the `<p> Django 2 Go - Paragraph Text </p>` line. Then refresh your `localhost:8000/main` page again and you should see the following:
 
 ![image](https://user-images.githubusercontent.com/63326895/111282330-8d37a900-8646-11eb-901a-f72596132eb2.png)
 
-Ok so it seems more text was added but it does not look very nice! Yes, that is because we need to tell the HTML page to use the Bootstrap libraries.
+Ok, so it seems more text was added but it does not look very nice! Yes, that is because we need to tell the HTML page to use the Bootstrap libraries.
 
 To do that go to the following link:
 
@@ -165,6 +165,7 @@ and then copy the CSS link (we won't need the JavaScript one for now):
 
 ![image](https://user-images.githubusercontent.com/63326895/111283674-0be11600-8648-11eb-993a-1ab2ce8bdcdb.png)
 
+Here is the link you need to use:
 
 `<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">`
 
@@ -183,7 +184,6 @@ Now take this link and paste it right under: `<title>Django 2 Go - Title</title>
 ...
 ```
 
-
 You can also delete these lines as we won't be needing them anymore:
 
 ```html
@@ -197,6 +197,11 @@ Now refresh your `localhost:8000/main` page and you should see:
 
 Looks a lot better!
 
+
+***
+
+
 In the next lesson we are going to personalize the page and some features!
+[Lesson 1.4: Personalize Your Website](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.4:-Personalize-Your-Website)
 
 
