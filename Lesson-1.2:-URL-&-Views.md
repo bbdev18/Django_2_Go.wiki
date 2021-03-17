@@ -1,6 +1,3 @@
-## Lesson 2: Setting up urls and creating views
-
-### Using the `urls.py` To Run HTML
 This is the simplest way of creating a very simple Django website. More involved sites require you create 'Apps'.
 
 In the file `urls.py` add the following code under the `#1...` comments are as shown:
