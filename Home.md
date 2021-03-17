@@ -23,10 +23,10 @@ The least you need to know is python. You don't need to know front-end developme
 ### What will the website do?
 The first lesson consists of 5 parts:
 1. [Lesson 1.1: Environment Setup](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.1:-Environment-Setup)
-2. Lesson 1.2: URL & Views
-3. Lesson 1.3: HTML Setup
-4. Lesson 1.4: Personalize Your Website
-5. Lesson 1.5: Optional Features
+2. [Lesson 1.2: URL & Views](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.2:-URL-&-Views)
+3. [Lesson 1.3: HTML Setup](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.3:-HTML-Setup)
+4. [Lesson 1.4: Personalize Your Website](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.4:-Personalize-Your-Website)
+5. [Lesson 1.5: Optional Features](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.5:-Optional-Features)
 
 This is what you will create in the end:
 
