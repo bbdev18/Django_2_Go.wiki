@@ -2,7 +2,9 @@
 
 ## Import CSV and Display Content
 
-Reference: https://abhishekchhibber.com/2017/03/01/django-importing-a-csv-file-to-database-models/
+References: 
+https://abhishekchhibber.com/2017/03/01/django-importing-a-csv-file-to-database-models/
+https://simpleisbetterthancomplex.com/tutorial/2018/04/03/how-to-integrate-highcharts-js-with-django.html
 
 models.py
 
