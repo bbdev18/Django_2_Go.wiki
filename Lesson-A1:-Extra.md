@@ -1,5 +1,12 @@
 # Django Shell
 
+## Useful Commands
+
+Clear Cache:
+
+`python ./manage.py collectstatic`
+
+
 ## Import CSV and Display Content
 
 References: 
