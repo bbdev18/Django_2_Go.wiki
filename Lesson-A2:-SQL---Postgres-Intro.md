@@ -63,3 +63,7 @@ DEMO_Test_DB=#
 
 Steps
  - Find location of .sql database and port it: `\i ‘/FileLocation/.sql’`
+
+## References
+
+https://www.guru99.com/postgresql-create-database.html
