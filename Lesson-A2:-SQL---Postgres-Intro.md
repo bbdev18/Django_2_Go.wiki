@@ -18,6 +18,13 @@ Python: 3.6+
   - List all DB's: `\l`
   - Connect to the new DB: `\c Test_DB`
 
+## Create Database
+```
+postgres=# CREATE DATABASE mar30;
+CREATE DATABASE
+postgres=#
+```
+
 Example of shell:
 
 ```
