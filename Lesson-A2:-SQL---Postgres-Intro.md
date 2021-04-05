@@ -64,6 +64,15 @@ DEMO_Test_DB=#
 Steps
  - Find location of .sql database and port it: `\i ‘/FileLocation/.sql’`
 
+Example:
+
+```
+postgres=# \c mar30
+You are now connected to database "mar30" as user "postgres".
+mar30=# \i 'D:/foldername/filename.sql'
+SET
+```
+
 ## References
 
 https://www.guru99.com/postgresql-create-database.html
