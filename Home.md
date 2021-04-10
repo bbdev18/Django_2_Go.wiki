@@ -27,6 +27,9 @@ The first lesson consists of 4 parts:
 3. [Lesson 1.3: HTML Setup](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.3:-HTML-Setup)
 4. [Lesson 1.4: Personalize Your Website](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.4:-Personalize-Your-Website)
 
+You can see a live version of the site:
+
+[Live Site URL](https://djangoapplepie.herokuapp.com/)
 
 This is what you will create in the end:
 
