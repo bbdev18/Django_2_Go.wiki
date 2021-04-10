@@ -29,7 +29,7 @@ The first lesson consists of 4 parts:
 
 You can see a live version of the site:
 
-[Live Site URL](https://djangoapplepie.herokuapp.com/)
+https://djangoapplepie.herokuapp.com/
 
 This is what you will create in the end:
 
