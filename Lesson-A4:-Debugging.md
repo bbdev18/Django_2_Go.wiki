@@ -29,6 +29,8 @@ $ python -i -m ipdb manage.py runserver
 
 django debugging
 
+Conditional Break_point: https://stackoverflow.com/questions/25275410/conditional-breakpoint-using-pdb/55159862#55159862
+
 https://www.bedjango.com/blog/how-debug-django-useful-tips/
 
 https://mike.tig.as/blog/2010/09/14/pdb/
