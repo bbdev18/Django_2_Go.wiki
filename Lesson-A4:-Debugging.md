@@ -9,13 +9,15 @@ import ipdb
 ipdb.set_trace()
 ```
 
-To do next line: n
+w(here): Print a stack trace, with the most recent frame at the bottom.
 
-To continue to next execution: c
+s(tep):Execute the current line, stop at the first possible occasion
 
-To jump to line: j <line_number>
+n(ext):Continue execution until the next line in the current function is reached or it returns.
 
-To print a variable: p <variable_name>
+r(eturn): Continue execution until the current function returns.
+
+c(ont(inue)):Continue execution, only stop when a breakpoint is encountered.
 
 ```
 xxx@xxxx MINGW64 /x/xxx/x/xxx (main)
