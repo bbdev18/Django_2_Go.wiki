@@ -15,7 +15,7 @@ To jump to line: j <line_number>
 To print a variable: p <variable_name>
 
 ```
-BBarsch@BBARSCH-NB1 MINGW64 /d/CSIR_Dev/dev/mango (main)
+xxx@xxxx MINGW64 /x/xxx/x/xxx (main)
 $ python -i -m ipdb manage.py runserver
 
 ```
