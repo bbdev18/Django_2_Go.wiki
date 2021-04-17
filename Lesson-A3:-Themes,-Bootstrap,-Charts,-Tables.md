@@ -24,12 +24,11 @@ https://www.highcharts.com/blog/tutorials/building-a-dashboard-with-highcharts-a
 
 ### References
 
-django debugging
-https://www.bedjango.com/blog/how-debug-django-useful-tips/
-https://mike.tig.as/blog/2010/09/14/pdb/
-https://stackoverflow.com/questions/1118183/how-to-debug-in-django-the-good-way
-
 ### Bugs
 
 https://stackoverflow.com/questions/17021484/highcharts-area-fillopacity-do-not-work-when-changing-the-color
+
+# Tables
+
+table BS - https://examples.bootstrap-table.com/#view-source
 
