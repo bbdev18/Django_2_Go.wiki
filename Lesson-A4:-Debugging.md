@@ -19,6 +19,8 @@ r(eturn): Continue execution until the current function returns.
 
 c(ont(inue)):Continue execution, only stop when a breakpoint is encountered.
 
+q(quit terminal - type `exit()` )
+
 ```
 xxx@xxxx MINGW64 /x/xxx/x/xxx (main)
 $ python -i -m ipdb manage.py runserver
