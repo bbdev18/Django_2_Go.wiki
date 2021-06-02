@@ -131,3 +131,42 @@ And that is it. Run your server and see if you can view all the relevant html pa
 and scale pages more efficiently.
 
 - at line 23 to 25, we are adding some JS
+
+4. Now lets add some CSS, firstly let us do the navbar. Go to: https://getbootstrap.com/docs/4.0/components/navbar/ choose the Nav html code and copy it
+and paste it into navbar.html:
+
+Then make some changes, remove:
+- disabled
+-  <span class="sr-only">(current)</span>
+
+To change colour scheme from light to dark:
+
+```html
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+```
+
+and change text to match our pages:
+
+```html
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#">Navbar</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav">
+      <li class="nav-item active">
+        <a class="nav-link" href="#">Dashboard</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Products</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+```
+
+5. 
