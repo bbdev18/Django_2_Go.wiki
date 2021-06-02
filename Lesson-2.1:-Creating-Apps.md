@@ -120,6 +120,42 @@ urlpatterns = [
 
 Now run your server at localhost:8000/accounts to check if you setup everything correctly
 
+10. If you see "Hello, world. You're at the accounts index." then you have set things up correctly and we
+can go to the last few steps. The next step is to update accounts/views.py `render` a proper html like this:
+
+```python
+from django.shortcuts import render
+# Create your views here.
+from django.http import HttpResponse
+
+def index(request):
+    return render(request, 'accounts/index.html')
+    # return HttpResponse("Hello, world. You're at the polls index.")
+
+```
+
+11. Now we need to create the location of the html, this is where the `double folder` structure comes in.
+Under accounts, create a folder called templates, then under that create a folder called accounts and then an html file called index.html:
+accounts/templates/accounts/index.html
+
+12. In the html file add the following:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title> Index Title </title>
+</head>
+<body>
+
+    <h1> Index Heading </h1>
+
+</body>
+</html>
+```
+
+Now run your server at localhost:8000/accounts to check if you see the heading `Index Heading`. If so you are all ready to go!
+
 ***
 
 
