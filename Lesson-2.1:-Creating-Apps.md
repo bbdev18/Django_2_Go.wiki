@@ -61,11 +61,64 @@ And then create the supersuer/admin by entering the following:
 
 `python manage.py startapp accounts`
 
+You should have a directory called accounts that looks like:
+
+```
+polls/
+    __init__.py
+    admin.py
+    apps.py
+    migrations/
+        __init__.py
+    models.py
+    tests.py
+    views.py
+```
+
 6. Tell the project about new app in settings.py add the following: 
 
 ```python INSTALLED_APPS =
 [... 'accounts',]
 ```
+
+7. Now go to accounts/views.py and add the following:
+
+```python
+from django.http import HttpResponse
+
+
+def index(request):
+    return HttpResponse("Hello, world. You're at the accounts index.")
+```
+
+8. Next, create a file called accounts/urls.py and add the following code:
+
+```python
+from django.urls import path
+
+from . import views
+
+urlpatterns = [
+    path('', views.index, name='index'),
+]
+```
+
+9. Now go to projname/urls.py and update code so it looks like:
+
+- we added include as an import
+- we added a new path to the accounts app
+
+```python
+from django.contrib import admin
+from django.urls import include, path
+
+urlpatterns = [
+    path('accounts/', include('accounts.urls')),
+    path('admin/', admin.site.urls),
+]
+```
+
+Now run your server at localhost:8000/accounts to check if you setup everything correctly
 
 ***
 
