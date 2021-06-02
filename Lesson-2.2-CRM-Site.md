@@ -121,3 +121,13 @@ urlpatterns = [
 And that is it. Run your server and see if you can view all the relevant html pages.
 
 > What was all the stuff we added in the html pages?
+>> Well, let us start with the main.html page:
+
+- at line 6, we just added bootstrap CDN path which can be found here: https://getbootstrap.com/docs/4.3/getting-started/introduction/ 
+
+- at line 11, we are using a useful body tag: `{% include 'accounts/navbar.html' %}` which adds a navbar to all pages 
+
+- at line 13 to 16 we have `{% block content %}` body tags that specifies certain html pages when their url is called. This allows us to separate
+and scale pages more efficiently.
+
+- at line 23 to 25, we are adding some JS
