@@ -300,7 +300,7 @@ Then go to `main.html` and add the code under the last `<link rel...>`
 
 ```
 
-8. For the products page, we just adding a table:
+8. For the `products.html` page, we just adding a table:
 From the link:
 https://github.com/divanov11/crash-course-CRM/blob/Part-3-Templates-and-Inheritance/crm1_v3_templates/accounts/templates/accounts/products.html
 
@@ -333,7 +333,7 @@ https://github.com/divanov11/crash-course-CRM/blob/Part-3-Templates-and-Inherita
 {% endblock content %}
 ```
 
-9. Now for the customers page, from the link:
+9. Now for the `customers.html` page, from the link:
 https://github.com/divanov11/crash-course-CRM/blob/Part-3-Templates-and-Inheritance/crm1_v3_templates/accounts/templates/accounts/customer.html
 
 We have 3 rows, tables, search bar, and another table
