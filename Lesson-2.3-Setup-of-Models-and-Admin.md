@@ -1,10 +1,11 @@
 # Lesson 2.3 Setup of Models and Admin
 
-1. Go to `accounts/models.py` and add update the file with the following:
+1. Go to `accounts/models.py` and add update the file with the following two Classes and one extra import:
 
 ```python
 
 from django.db import models
+from django.contrib import admin
 
 # Create your models here.
 class Customer(models.Model):
@@ -16,6 +17,9 @@ class Customer(models.Model):
 	def __str__(self):
 		return self.name
 
+class CustomerAdmin(admin.ModelAdmin):
+	list_display = ('name', 'phone', 'date_created')
+
 ```
 
 2. Now go to `accounts/admin.py` and update the file with:
@@ -23,7 +27,7 @@ class Customer(models.Model):
 ```python
 from .models import *
 
-admin.site.register(Customer)
+admin.site.register(Customer, CustomerAdmin)
 ```
 
 3. Now run:
