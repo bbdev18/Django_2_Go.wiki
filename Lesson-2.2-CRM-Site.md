@@ -283,15 +283,15 @@ Then go to `main.html` and add the code under the last `<link rel...>`
 		body{
 			background-color: #ebeff5;
 		}
-		# See in status.html - see the id = total-orders
+		
 		#total-orders{
 			background-color: #4cb4c7;
 		}
-		# See in status.html - see the id = orders-delivered
+		
 		#orders-delivered{
 			background-color: #7abecc;
 		}
-		# See in status.html - see the id = orders-pending
+		
 		#orders-pending{
 			background-color: #7CD1C0;
 		}
