@@ -4,7 +4,7 @@ Lesson 2.1 was a generic lesson aimed at getting you properly setup. You should 
 
 Now we will start the first of many projects which is a basic customer relations website. The other sites will be a polling site and an e-commerce site.
 
-1. Following on from lesson 2.1, update accounts/views.py with the following:
+1. Following on from lesson 2.1, update `accounts/views.py` with the following:
 
 ```python
 from django.shortcuts import render
@@ -24,7 +24,7 @@ def customer(request):
 
 ```
 
-2. Update accounts/urls.py like this:
+2. Update `accounts/urls.py` like this:
 
 ```python
 from django.urls import path
@@ -38,9 +38,9 @@ urlpatterns = [
 ]
 ```
 
-3. Now we need to create quite a few html files. We will explain later why we added what where... Firstly we need our main.html and then as you saw in accounts/view.py we need dashboard.html, products.html, and customer.html. So let us first create those under the templates/accounts directory.
+3. Now we need to create quite a few html files. We will explain later why we added what where... Firstly we need our `main.html` and then as you saw in `accounts/view.py` we need `dashboard.html`, `products.html`, and `customer.html`. So let us first create those under the `templates/accounts` directory.
 
-3.1 For main.html, it must have the following:
+3.1 For `main.html`, it must have the following:
 
 ```html
 
@@ -74,7 +74,7 @@ urlpatterns = [
 
 ```
 
-3.2 dashboard.html must have the following:
+3.2 `dashboard.html` must have the following:
 
 ```html
 {% extends 'accounts/main.html' %}
@@ -86,7 +86,7 @@ urlpatterns = [
 {% endblock %}
 ```
 
-3.3 products.html must have the following:
+3.3 `products.html` must have the following:
 
 ```html
 {% extends 'accounts/main.html' %}
@@ -98,7 +98,7 @@ urlpatterns = [
 {% endblock %}
 ```
 
-3.4 customer.html must have the following:
+3.4 `customer.html` must have the following:
 
 ```html
 {% extends 'accounts/main.html' %}
@@ -110,7 +110,7 @@ urlpatterns = [
 {% endblock %}
 ```
 
-3.5 Now you will see there is body tag `{% include 'accounts/navbar.html' %}` so we need an html file called navbar.html that has:
+3.5 Now you will see there is body tag `{% include 'accounts/navbar.html' %}` so we need an html file called `navbar.html` that has:
 
 ```html
 <h1> Navbar </h1>
@@ -121,7 +121,7 @@ urlpatterns = [
 And that is it. Run your server and see if you can view all the relevant html pages.
 
 > What was all the stuff we added in the html pages?
->> Well, let us start with the main.html page:
+>> Well, let us start with the `main.html` page:
 
 - at line 6, we just added bootstrap CDN path which can be found here: https://getbootstrap.com/docs/4.3/getting-started/introduction/ 
 
@@ -132,8 +132,8 @@ and scale pages more efficiently.
 
 - at line 23 to 25, we are adding some JS
 
-4. Now lets add some CSS, firstly let us do the navbar. Go to: https://getbootstrap.com/docs/4.0/components/navbar/ choose the Nav html code and copy it
-and paste it into navbar.html:
+4. Now lets add some CSS, firstly let us do the `navbar.html` Go to: https://getbootstrap.com/docs/4.0/components/navbar/ choose the `Nav` html code and copy it
+and paste it into `navbar.html`:
 
 Then make some changes, remove:
 - disabled
@@ -169,7 +169,7 @@ and change text to match our pages:
 
 ```
 
-5. Now create a status.html file, add an , code from: 
+5. Now create a `status.html` file, add an , code from: 
 https://github.com/divanov11/crash-course-CRM/blob/Part-3-Templates-and-Inheritance/crm1_v3_templates/accounts/templates/accounts/status.html
 
 ```html
@@ -219,7 +219,7 @@ https://github.com/divanov11/crash-course-CRM/blob/Part-3-Templates-and-Inherita
 
 ```
 
-6. Now we are going to build the dashboard layout, get the the html code, and for copy everything and put it inside the `block content tags`, here is the link:
+6. Now we are going to build the `dashboard.html` layout, get the the html code, and for copy everything and put it inside the `block content tags`, here is the link:
 https://github.com/divanov11/crash-course-CRM/blob/Part-3-Templates-and-Inheritance/crm1_v3_templates/accounts/templates/accounts/dashboard.html
 
 ```html
@@ -273,8 +273,7 @@ https://github.com/divanov11/crash-course-CRM/blob/Part-3-Templates-and-Inherita
 
 7. Now add some css to the status columns, get the css from 
 https://github.com/divanov11/crash-course-CRM/blob/Part-3-Templates-and-Inheritance/crm1_v3_templates/accounts/templates/accounts/main.html
-Then go to main.html:
-under the last <link rel...>
+Then go to `main.html` and add the code under the last `<link rel...>`
 
 ```
 <style>		
