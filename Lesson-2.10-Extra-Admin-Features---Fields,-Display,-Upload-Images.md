@@ -31,6 +31,7 @@ class UILog(models.Model):
 
 class UILogAdmin(admin.ModelAdmin):
 	list_display = ('id','name', 'title', 'category','status','log_image','date_created')
+        list_filter = ('name','category','status',date_created)
 
 ```
 
@@ -39,7 +40,7 @@ will see in the admin page.
 
 2. You will also see `description = models.TextField()` is a larger text area greater than 255 compared to `CharField`.
 
-3. The other `class UILogAdmin` is used to display the field names. This also needs to be added in the `accounts/admin.py` file:
+3. The other `class UILogAdmin` is used to display and filter the field names. Note the following also needs to be added in the `accounts/admin.py` file:
 
 ```python
 admin.site.register(UILog, UILogAdmin)
