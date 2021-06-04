@@ -31,7 +31,7 @@ class UILog(models.Model):
 
 class UILogAdmin(admin.ModelAdmin):
 	list_display = ('id','name', 'title', 'category','status','log_image','date_created')
-        list_filter = ('name','category','status',date_created)
+        list_filter = ('name','category','status','date_created')
 
 ```
 
