@@ -86,3 +86,6 @@ References:
 1. https://learndjango.com/tutorials/django-file-and-image-uploads-tutorial
 
 2. https://www.youtube.com/watch?v=aNk2CAkHvlE
+
+Export CSV
+3. https://www.endpoint.com/blog/2012/02/22/dowloading-csv-file-with-from-django
