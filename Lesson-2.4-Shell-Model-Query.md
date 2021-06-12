@@ -1,4 +1,4 @@
-# Lesson 2.4 QuerySet to HTML & Shell Model Query
+# Lesson 2.4 Shell Model Query
 
 Query sets to the database:
 
