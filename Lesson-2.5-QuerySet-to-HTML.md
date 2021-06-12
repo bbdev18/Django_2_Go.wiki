@@ -7,17 +7,17 @@ templates like we did in shell
 
 We want to fill out the product page by querying from the DB and display in the HTMl, we do this in views.
 So in accounts/views.py first add
-
+```
     from .models import *
-
+```
 Then in the products funtion add, so we can now pass them into the template:
-
+```
     products = Product.objects.all()
-
+```
 And then also add it to the render:
-
+```
     return render(request, 'accounts/products.html', {'products':products})
-
+```
 Note we call {'name_of_key':key}
 So now we can use products in the templates
 
@@ -25,7 +25,7 @@ Now you can go to the template for products.html and add the loop just under the
 
 So make a for loop:
 
-```python
+```
 
 						{% for i in products %}
 						<tr>
@@ -35,10 +35,12 @@ So make a for loop:
 
 ```
 Note:
+```
 The <table> tag defines an HTML table. Each table row is defined with a <tr> tag. Each table header is
  defined with a <th> tag. Each table data/cell is defined with a <td> tag. By default, the text in <th> elements are bold and centered.
+```
 
-```python
+```html
 						{% for i in products %}
 
 							{{i.name}}
@@ -46,7 +48,7 @@ The <table> tag defines an HTML table. Each table row is defined with a <tr> tag
 						{% endfor %}
 ```
 Would just print the names, one next to each other not in a row
-```python
+```html
 						{% for i in products %}
 						<tr>
 							{{i.name}}
@@ -55,7 +57,7 @@ Would just print the names, one next to each other not in a row
 ```
 Does the same as the previous step as you must assign the variable with the <td> tag to indicate
 it needs to be assigned to a cell
-```python
+```html
 
 						{% for i in products %}
 						
@@ -66,7 +68,7 @@ it needs to be assigned to a cell
 Now this one assigns it to a cell but in one row we we want for each new row assign a new variable.
 
 Note difference between:
-```python
+```html
 
 						<tr> # Specifies only in one row assign these data values in the table
 							<td>Product</td>
@@ -75,7 +77,7 @@ Note difference between:
 						</tr>
 ```
 And: # only in one row assign these as headers
-```python
+```html
 						<tr>
 							<th>Product</th>
 							<th>Category</th>
@@ -84,7 +86,7 @@ And: # only in one row assign these as headers
 
 ```
 2. Now to fill out the rest of the products info like category and price, just add it to the for loop:
-```python
+```html
 						{% for i in products %}
 						<tr>
 							<td>{{i.name}}</td>
