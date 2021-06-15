@@ -125,6 +125,15 @@ Can chain the filter like:
 
 `products = Product.objects.filter(category="Outdoor", name="John Doe")`
 
+??? not sure how you can use john doe ???
+
+```
+>>> products = Product.objects.filter(category="Indoor",name="Chicken")
+>>> products
+<QuerySet [<Product: Chicken>]>
+>>>
+```
+
 7. Now sort data - products
 
 `leastToGreatest = Product.objects.all().order_by('id') `
