@@ -3,6 +3,14 @@
 Render data to templates and using template tags and do similar querysets in 
 templates like we did in shell
 
+First update the `navbar.hml` to:
+
+```
+      <li class="nav-item">
+        <a class="nav-link" href="products">Products</a>
+      </li>
+```
+
 1. Go to accounts/templates/products.html
 
 We want to fill out the product page by querying from the DB and display in the HTMl, we do this in views.
