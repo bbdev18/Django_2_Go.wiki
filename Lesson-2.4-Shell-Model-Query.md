@@ -40,7 +40,7 @@ so you an use :
 5.1 Top Down
 RELATED SET EXAMPLE
 
-`class ParentModel(models.Model):
+`class ParentModel(models.Model)`:
 
 `name = models.CharField(max_length=200, null=True)`
 
