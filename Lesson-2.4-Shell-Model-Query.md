@@ -37,12 +37,13 @@ so you an use :
 
 5. Now query only peters orders, we can use filters, or query downards...using a "related query set".
 
+```
 Parent:
 Customer(name, phone, email, date_created)
 
 Child:
 Order(customer(),product, date_created, status)
-
+```
 5.1 Top Down
 RELATED SET EXAMPLE
 
