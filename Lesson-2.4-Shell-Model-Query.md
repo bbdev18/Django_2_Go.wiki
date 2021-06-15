@@ -37,6 +37,12 @@ so you an use :
 
 5. Now query only peters orders, we can use filters, or query downards...using a "related query set".
 
+Parent:
+Customer(name, phone, email, date_created)
+
+Child:
+Order(customer(),product, date_created, status)
+
 5.1 Top Down
 RELATED SET EXAMPLE
 
@@ -75,6 +81,11 @@ So the customer/person is the Parent, and the order is the child...
 <Product: Chicken>
 >>>
 ```
+Parent:
+Customer(name, phone, email, date_created)
+
+Child:
+Order(customer(),product, date_created, status) 
 
 5.2: Bottom Up (Child to Parent)
 
@@ -83,6 +94,20 @@ So the customer/person is the Parent, and the order is the child...
 `print(order.customer.name)`
 
 Peter Piper
+
+```
+>>> orders = Order.objects.first()
+>>> orders.product
+<Product: Chicken>
+>>> orders.name
+Traceback (most recent call last):
+  File "<console>", line 1, in <module>
+AttributeError: 'Order' object has no attribute 'name'
+>>> orders.customer.name
+'Peter Piper'
+>>>
+
+```
 
 6. Now lets do a filter:
 
