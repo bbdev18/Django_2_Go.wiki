@@ -47,11 +47,13 @@ Order(customer(),product, date_created, status)
 5.1 Top Down
 RELATED SET EXAMPLE
 
-`class ParentModel(models.Model)`:
 
-`name = models.CharField(max_length=200, null=True)`
 
 ```python
+class ParentModel(models.Model):
+
+        name = models.CharField(max_length=200, null=True)
+
 class ChildModel(models.Model):
 
 	parent = models.ForeignKey(ParentModel)
