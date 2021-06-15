@@ -146,6 +146,18 @@ and reverse:
 
 `products = Product.objects.filter(tags__name="Sports")`
 
+Note below, the unique tag that was created was only sport - see its case and letter sensitive
+```
+>>> products = Product.objects.filter(tags__name="Sports")
+>>> products = Product.objects.filter(tags__name="sports")
+>>> products
+<QuerySet []>
+>>> products = Product.objects.filter(tags__name="sport")
+>>> products
+<QuerySet [<Product: Ball>]>
+>>>
+```
+
 References:
 
 Get Last Login: https://stackoverflow.com/questions/11352495/get-last-login-time-for-a-certain-user-django
