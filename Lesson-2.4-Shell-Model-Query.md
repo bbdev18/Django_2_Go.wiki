@@ -65,6 +65,17 @@ So the customer/person is the Parent, and the order is the child...
 
 `customer2_orders = customer2.order_set.all()`
 
+```
+>>> customer2_orders = customer2.order_set.all()
+>>> customer2_orders
+<QuerySet [<Order: Order object (1)>, <Order: Order object (2)>]>
+>>> customer2_orders.first()
+<Order: Order object (1)>
+>>> customer2_orders.first().product
+<Product: Chicken>
+>>>
+```
+
 5.2: Bottom Up (Child to Parent)
 
 `order = Order.objects.first()`
