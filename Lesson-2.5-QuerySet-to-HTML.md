@@ -3,6 +3,9 @@
 Render data to templates and using template tags and do similar querysets in 
 templates like we did in shell
 
+![image](https://user-images.githubusercontent.com/63326895/122193329-b27dc280-ce94-11eb-8de5-7ab4939d1fe8.png)
+
+
 1. Update dashboard.html
 ```html
 {%  extends 'accounts/main.html' %}
