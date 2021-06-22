@@ -1,4 +1,7 @@
 ~~~~~~~~~~~~~~~~~~~Lesson 10:~~~~~~~~~~~~~~~~~~~~
+
+!!! LOOK AT PHP FORMS HERE TOO !!!
+
 Create Update & Delete with Model Forms
 So by clicking create order, fill out a form, and then redirected
 to pages and then update and delete orders
