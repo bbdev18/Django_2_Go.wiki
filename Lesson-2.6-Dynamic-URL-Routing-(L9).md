@@ -1,4 +1,3 @@
-# Lesson 2.6 Dynamic URL Routing
 
 Dynamic URL Routing & Templates
 
@@ -373,3 +372,9 @@ Side add a blank heading to line up table in dashboard:
 class = "btn btn-sm btn-info"
 class = "btn btn-sm btn-danger"
 ```
+
+
+
+***
+
+Ref: https://www.youtube.com/watch?v=HhjnQIpXqPc&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO&index=9
