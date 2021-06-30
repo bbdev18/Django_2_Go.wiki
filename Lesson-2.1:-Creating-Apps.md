@@ -154,7 +154,7 @@ accounts/templates/accounts/index.html
 </html>
 ```
 
-Now run your server at localhost:8000/accounts to check if you see the heading `Index Heading`. If so you are all ready to go!
+Now restart the server and run your server at localhost:8000/accounts to check if you see the heading `Index Heading`. If so you are all ready to go!
 
 ***
 
