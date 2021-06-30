@@ -147,7 +147,7 @@ Lastly, create the folder called `static/images/`:
 
   - asgi.py
 ```
-Now if you refresh your page you should get:
+Might need to restart the server and then if you refresh your page you should get:
 
 ![image](https://user-images.githubusercontent.com/63326895/111407330-557b4080-86dc-11eb-8292-e92605d400a9.png)
 
