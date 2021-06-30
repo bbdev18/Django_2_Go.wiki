@@ -193,15 +193,3 @@ Note below, the unique tag that was created was only sport - see its case and le
 >>>
 ```
 
-References:
-
-Get Last Login: https://stackoverflow.com/questions/11352495/get-last-login-time-for-a-certain-user-django
-
-```
-user = User.objects.get(username='user1')
-last_login = user.last_login
-```
-
-https://tutorial.djangogirls.org/en/django_orm/
-
-https://www.codementor.io/@overiq/basics-of-django-orm-cwamhcerp
