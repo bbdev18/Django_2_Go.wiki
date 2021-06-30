@@ -88,7 +88,7 @@ This gives us:
 ![image](https://user-images.githubusercontent.com/63326895/111406708-7000ea00-86db-11eb-9db9-37fd0ddb3aaf.png)
 
 
-Now the last thing we are going to add is an image called `map.jpg`. To do this there a few steps. The first step is just to add the following line of code `<img src="/static/images/map.jpg" style="width:100%"> ` under the second last </div>:
+Now the last thing we are going to add is an image called `map.jpg`. To do this there a few steps. The first step is just to add the following line of code ```<img src="/static/images/map.jpg" style="width:100%"> ``` under the second last `</div>`:
 
 ```html
 		<div class="col-md-4">
