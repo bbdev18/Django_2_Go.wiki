@@ -8,7 +8,7 @@ https://docs.djangoproject.com/en/3.1/ref/models/querysets/
 
 `queryset = Customer.objects.all() -> .get() .filter() .exclude()`
 
-1. go to the command line and run python manage.py shell
+1. go to the command line and run `python manage.py shell`
 
 Need an import:
 
