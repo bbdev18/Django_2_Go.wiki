@@ -1,6 +1,8 @@
 Here we will just be editing/updating the HTML page and changing some of the CSS. If you have no experience with CSS that is fine, this tutorial assumes that.
 
-First let us change the color scheme and some text:
+First let us change the color scheme and some text. 
+
+Go to the `<div class="jumbotron` and update with the following:
 
 ```html
 <div class="jumbotron text-center" style="background-color: #f4511e; color: white;">
@@ -21,7 +23,9 @@ This gives us:
 ![image](https://user-images.githubusercontent.com/63326895/111406608-45af2c80-86db-11eb-9b00-fb6dde7ae5e0.png)
 
 
-Let us update the navbar and remove a lot of links so you are only left with:
+Let us update the navbar and remove a lot of links so you are only left with. 
+
+Go to `<nav class="navbar` and update the following :
 
 ```html
 <nav class="navbar navbar-expand-lg navbar-light bg-light">				 
@@ -46,7 +50,9 @@ This gives us:
 ![image](https://user-images.githubusercontent.com/63326895/111406662-5c558380-86db-11eb-879d-339c250cb269.png)
 
 
-We can update the paragraph info:
+We can update the paragraph info. 
+
+Go to <div class="row"> and update the following:
 
 ```html
 <div class="row">
