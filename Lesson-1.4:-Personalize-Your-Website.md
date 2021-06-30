@@ -124,6 +124,29 @@ STATICFILES_DIRS = [
 ]
 
 ```
+
+Lastly, create the folder called `static/images/`:
+
+```python
+.../projname/
+- manage.py
+
+- db.sqlite3
+
+- main.html
+
+- static/images/
+
+- projname/
+
+  - wsgi.py
+
+  - urls.py
+
+  - settings.py
+
+  - asgi.py
+```
 Now if you refresh your page you should get:
 
 ![image](https://user-images.githubusercontent.com/63326895/111407330-557b4080-86dc-11eb-8292-e92605d400a9.png)
