@@ -60,7 +60,7 @@ Now go to your browser and enter the following IP address `http://127.0.0.1:8000
 
 `python .\manage.py migrate`
 
-Once you do this a new file called `db.sqlite3` should be added. This file is your default database.
+Once you do this a new file called `db.sqlite3` should be added. This file is your default database, note you do not need to do `makemigrations` yet.
 
 And then create the supersuer/admin by entering the following:
 
