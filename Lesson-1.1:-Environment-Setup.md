@@ -46,6 +46,10 @@ We are only going to be using the `urls.py` and `settings.py` files for now to g
 
 `python .\manage.py runserver`
 
+Side note:
+
+If you want a specific port use: `python manage.py runserver 80`
+
 It should look something like this:
 
 ![image](https://user-images.githubusercontent.com/63326895/111446362-fbe33800-8714-11eb-90e0-8007810857da.png)
