@@ -64,7 +64,7 @@ And then create the supersuer/admin by entering the following:
 You should have a directory called accounts that looks like:
 
 ```
-polls/
+accounts/
     __init__.py
     admin.py
     apps.py
@@ -154,7 +154,57 @@ accounts/templates/accounts/index.html
 </html>
 ```
 
+
+
 Now restart the server and run your server at localhost:8000/accounts to check if you see the heading `Index Heading`. If so you are all ready to go!
+
+12. Now create a folder called /static/images/ so your folder structure looks like:
+
+```python
+.../projname/
+- manage.py
+
+- db.sqlite3
+
+- static/images/
+
+- projname/
+
+  - wsgi.py
+
+  - urls.py
+
+  - settings.py
+
+  - asgi.py
+```
+
+13. Add `<img src="/static/images/map.jpg" style="width:100%"> ` in your `html`:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title> Index Title </title>
+</head>
+<body>
+
+    <h1> Index Heading </h1>
+
+    <img src="/static/images/map.jpg" style="width:100%">
+
+</body>
+</html>
+```
+
+14. At the bottom your `settings.py` add the following:
+
+```python
+STATICFILES_DIRS = [ os.path.join(BASE_DIR,'static')]
+MEDIA_URL = '/images/' 
+```
+
+
 
 ***
 
