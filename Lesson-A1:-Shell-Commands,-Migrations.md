@@ -18,3 +18,7 @@ last_login = user.last_login
 https://tutorial.djangogirls.org/en/django_orm/
 
 https://www.codementor.io/@overiq/basics-of-django-orm-cwamhcerp
+
+3. Migrations
+
+python manage.py showmigrations 
