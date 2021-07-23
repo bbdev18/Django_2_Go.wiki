@@ -38,7 +38,15 @@ urlpatterns = [
 ]
 ```
 
-3. Now we need to create quite a few html files. We will explain later why we added what where... Firstly we need our `main.html` and then as you saw in `accounts/view.py` we need `dashboard.html`, `products.html`, and `customer.html`. So let us first create those under the `templates/accounts` directory.
+3. Now we need to create quite a few html files. We will explain later why we added what where.
+
+We need
+
+1. `main.html`
+2. `dashboard.html`
+3. `products.html`
+4. `customer.html`
+5. `navbar.html`
 
 3.1 For `main.html`, it must have the following:
 
