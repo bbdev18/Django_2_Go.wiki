@@ -197,7 +197,13 @@ Now restart the server and run your server at localhost:8000/accounts to check i
 </html>
 ```
 
-14. At the bottom your `settings.py` add the following:
+14. At the top of your `settings.py` add the following:
+
+```python
+import os
+```
+
+15. At the bottom your `settings.py` add the following:
 
 ```python
 STATICFILES_DIRS = [ os.path.join(BASE_DIR,'static')]
