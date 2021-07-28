@@ -109,7 +109,7 @@ Do a makemigrations and migrate...
 </div>
 ```
 
- 
+ ![image](https://user-images.githubusercontent.com/63326895/127402102-3c8e1df4-55fe-4985-88c0-d7c885e7a354.png)
 
 ***
 
