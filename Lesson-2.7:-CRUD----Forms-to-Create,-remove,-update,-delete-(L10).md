@@ -118,7 +118,70 @@ path('update_order/<str:pk>/', views.updateOrder, name='updateOrder'),
 
 This will automatically update the form which you can update.
 
-!!! WHERE IS `order.id` defined - it should have come from context via updateOrder but its not
+!!! WHERE IS `order.id` defined - it should have come from context via updateOrder but its not!!!
+I think it comes from `form = OrderForm(instance=order)` and `form` is passed as context to html...
+No its from the for loop, note order.id is an input into href - goes into `updateOrder`!!!
+
+
+13. Create a html called `delete.html` with the following:
+
+```html
+{% extends 'accounts/main.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<p> Are you sure you want to delete "{{item}}"?</p>
+
+<form action="{% url 'deleteOrder' item.id %}" method="POST">
+	{% csrf_token %}	
+
+<a href="{% url 'home' %}">Cancel</a>
+<input type="submit" name="Confirm">
+
+
+</form>
+
+
+{% endblock %}
+```
+
+14. In `views.py` create a function called `deleteOrder` with the following:
+
+```python
+def deleteOrder(request, pk):
+    order = Order.objects.get(id=pk)
+    if request.method == "POST":
+        order.delete()
+        return redirect('/accounts/')
+    context = {'item':order}
+    return render(request, 'accounts/delete.html',context)
+``` 
+
+15. In models.py add the following to the `Order` class:
+
+```python
+    def __str__(self):
+        return self.product.name
+```
+
+16. In `urls.py` add the following:
+
+```python
+path('delete_order/<str:pk>/', views.deleteOrder, name='deleteOrder'),
+```
+
+17. Then in `dashboard.html` update the `Delete` button with the following:
+
+```html
+<td><a class="btn btn-sm btn-danger" href="{% url 'deleteOrder' order.id %}">Delete</a></td>
+```
+Note that order.id comes from the `for` loop and is an input into `deleteOrder`.
+
+You should see the following if you click on the `Delete` button:
+
+![image](https://user-images.githubusercontent.com/63326895/127310265-dca528c3-b39c-4735-925f-faa38f7d8cc5.png)
 
 ~~~~~~~~~~~~~~~~~~~Lesson 10:~~~~~~~~~~~~~~~~~~~~
 
