@@ -1,3 +1,119 @@
+1. `pip install django-filter`
+
+* note the dash when installing and the underscore when using * 
+2. `settings.py`:
+
+```python
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'accounts',
+    'django_filters',
+]
+
+```
+
+3. Create file called `filters.py` with:
+
+```python
+import django_filters
+from .models import *
+
+class OrderFilter(django_filters.FilterSet):
+	class Meta:
+		model = Order 
+		fields = '__all__'
+```
+
+4. Now in `views.py` add the filtering in the `customer` function:
+
+```python
+def customer(request, pk_test):
+    customer = Customer.objects.get(id=pk_test)
+
+    orders = customer.order_set.all()
+    order_count = orders.count()
+
+    myFilter = OrderFilter(request.GET, queryset=orders)
+    orders = myFilter.qs
+
+    context = {'customer':customer, 'orders':orders, 'order_count':order_count, 'myFilter':myFilter}
+
+    return render(request, 'accounts/customer.html',context)
+
+```
+5. Now let us customize our `filter.py`:
+
+```python
+import django_filters
+from django_filters import DateFilter, CharFilter
+
+from .models import *
+
+class OrderFilter(django_filters.FilterSet):
+
+	start_date = DateFilter(field_name="date_created",lookup_expr='gte')
+	end_date = DateFilter(field_name="date_created",lookup_expr='lte')
+	note = CharFilter(field_name='note', lookup_expr='icontains')
+
+	class Meta:
+		model = Order 
+		fields = '__all__'
+		exclude = ['customer','date_created']
+```
+
+6. Add a `note` field to the `Order` class in `models.py`:
+
+```python
+note = models.CharField(max_length=200, null=True)
+```
+
+Do a makemigrations and migrate...
+
+7. Update the `customer.html` page by removing category and replacing it with `note`:
+
+```html
+<div class="row">
+	<div class="col-md">
+		<div class="card card-body">
+			<table class="table table-sm">
+				<tr>
+					<th>Product</th>
+					<th>Note</th>
+					<th>Date Orderd</th>
+					<th>Status</th>
+					<th>Update</th>
+					<th>Remove</th>
+				</tr>
+
+				{% for order in orders %}
+				<tr>
+
+					<td>{{order.product}}</td> 
+					<!-- or order.product.name -->
+					<td>{{order.note}}</td> 
+					<td>{{order.date_created}}</td> 
+					<td>{{order.status}}</td>
+					<td><a class="btn btn-sm btn-info" href="{% url 'updateOrder' order.id %}">Update</a></td>
+					<td><a class="btn btn-sm btn-danger" href="{% url 'deleteOrder' order.id %}">Delete</a></td>
+
+				</tr>
+				{% endfor %}
+			</table>
+		</div>
+	</div>
+</div>
+```
+
+ 
+
+***
+
+
 Filter Form Table Search - Multi param search filter
 using django filter package
 
