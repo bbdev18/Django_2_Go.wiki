@@ -38,7 +38,9 @@ path('create_order/', views.createOrder, name='createOrder'),
 <a class="btn btn-primary  btn-sm btn-block" href="{% url 'createOrder' %}">Create Order</a>
 ```
 
-5. Run your server and check that the `Create Order` button works.
+5. Run your server and check that the `Create Order` button works. 
+![image](https://user-images.githubusercontent.com/63326895/127293041-a6c5fba7-1f45-4a6a-99a0-b87d20b8d9e0.png)
+
 
 
 
