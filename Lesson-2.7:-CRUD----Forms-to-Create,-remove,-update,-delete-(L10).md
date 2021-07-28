@@ -1,3 +1,47 @@
+CRUD - Forms to Create, remove, update, delete
+
+1. Create an html file called `order_form.html` with the following:
+
+```html
+{% extends 'accounts/main.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<form action="" method="POST">
+	
+<input type="submit" name="Submit">
+
+</form>
+
+
+{% endblock %}
+```
+
+2. Create a new view/function in `accounts/views.py` at the end of the file which is defined as:
+
+```python
+def createOrder(request):
+    context = {}
+    return render(request,'accounts/order_form.html',context)
+```
+
+3. Add a url pattern in `accounts/urls.py`:
+
+```python
+path('create_order/', views.createOrder, name='createOrder'),
+```
+4. In `dashboard.html` update the `Create Order` button to:
+
+```html
+<a class="btn btn-primary  btn-sm btn-block" href="{% url 'createOrder' %}">Create Order</a>
+```
+
+5. Run your server and check that the `Create Order` button works.
+
+
+
 ~~~~~~~~~~~~~~~~~~~Lesson 10:~~~~~~~~~~~~~~~~~~~~
 
 !!! LOOK AT PHP FORMS HERE TOO !!!
