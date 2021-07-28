@@ -56,10 +56,16 @@ class OrderForm(ModelForm):
 7. In views.py add the import: `from .forms import OrderForm` and then update `createOrder`:
 
 ```python
+
 def createOrder(request):
     
     if request.method == 'POST':
         print('Printing POST:', request.POST)
+        form = OrderForm(request.POST)
+        if form.is_valid:
+            form.save()
+            return redirect('/accounts/')
+            # will send us back to dashboard
 
     form = OrderForm
 
@@ -80,9 +86,39 @@ Printing POST: <QueryDict: {'csrfmiddlewaretoken': ['4QswsavIf8fEb96xK5St9ncmAWM
 
 ```
 
+10. In `views.py` add `redirect` to import shortcuts and then create another function called `updateOrder`:
 
+```python
+def updateOrder(request, pk):
 
+    order = Order.objects.get(id=pk)
+    form = OrderForm(instance=order)
 
+    if request.method == 'POST':
+        form = OrderForm(request.POST, instance=order)
+        if form.is_valid:
+            form.save()
+            return redirect('/accounts/')
+
+    context = {'form':form}
+    return render(request,'accounts/order_form.html', context)
+```
+
+11. In `urls.py` add a dynamic url:
+
+```python
+path('update_order/<str:pk>/', views.updateOrder, name='updateOrder'),
+```
+
+12. Then in `dashboard.html` update the `Update` button to:
+
+```html
+<td><a class="btn btn-sm btn-info" href="{% url 'updateOrder' order.id %}">Update</a></td>
+```
+
+This will automatically update the form which you can update.
+
+!!! WHERE IS `order.id` defined - it should have come from context via updateOrder but its not
 
 ~~~~~~~~~~~~~~~~~~~Lesson 10:~~~~~~~~~~~~~~~~~~~~
 
