@@ -1,4 +1,6 @@
-CRUD - Forms to Create, remove, update, delete
+# CRUD - Forms to Create, remove, update, delete
+
+## Functionality
 
 1. Create an html file called `order_form.html` with the following:
 
@@ -182,6 +184,44 @@ Note that order.id comes from the `for` loop and is an input into `deleteOrder`.
 You should see the following if you click on the `Delete` button:
 
 ![image](https://user-images.githubusercontent.com/63326895/127310265-dca528c3-b39c-4735-925f-faa38f7d8cc5.png)
+
+18. Copy the `Update` and `Delete` links from the `dashboard.html` and replace it with the same button names in `customer.html`:
+
+```html
+<td><a class="btn btn-sm btn-info" href="{% url 'updateOrder' order.id %}">Update</a></td>
+<td><a class="btn btn-sm btn-danger" href="{% url 'deleteOrder' order.id %}">Delete</a></td>
+```
+
+## CSS and Styling
+
+1. In `order_form.html` and `delete.html` add this:
+
+```html
+<br>
+
+<div class="row">
+	<div class="col-md-6">
+		<div class="card card-body">
+
+
+
+		</div>
+	</div>
+</div>
+
+```
+
+2. In `delete.html` give the buttons css:
+
+```html
+<a class="btn btn-warning" href="{% url 'home' %}">Cancel</a>
+<input class="btn btn-danger" type="submit" name="Confirm">
+```
+
+
+***
+
+Ref:  https://www.youtube.com/watch?v=EX6Tt-ZW0so&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO&index=11
 
 ~~~~~~~~~~~~~~~~~~~Lesson 10:~~~~~~~~~~~~~~~~~~~~
 
