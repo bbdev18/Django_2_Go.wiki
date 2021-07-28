@@ -163,7 +163,8 @@ def createOrder(request,pk):
 {% endblock %}
 ```
 
-8. But you will get an error if you try submit. So then update `if` condition in `createOrder` with `formset`:
+
+***
 
 
 
