@@ -41,6 +41,46 @@ path('create_order/', views.createOrder, name='createOrder'),
 5. Run your server and check that the `Create Order` button works. 
 ![image](https://user-images.githubusercontent.com/63326895/127293041-a6c5fba7-1f45-4a6a-99a0-b87d20b8d9e0.png)
 
+6. Create a file called `forms.py` and add the following:
+
+```python
+from django.forms import ModelForm
+from .models import Order
+
+class OrderForm(ModelForm):
+	class Meta:
+		model = Order
+		fields = '__all__'
+```
+
+7. In views.py add the import: `from .forms import OrderForm` and then update `createOrder`:
+
+```python
+def createOrder(request):
+    
+    if request.method == 'POST':
+        print('Printing POST:', request.POST)
+
+    form = OrderForm
+
+    context = {'form':form}
+    return render(request,'accounts/order_form.html',context)
+```
+
+8. Refresh your page and you should see:
+
+![image](https://user-images.githubusercontent.com/63326895/127297465-3f07043f-3482-4e62-a868-1927a2609668.png)
+
+9. Fill in the form and submit so you should see the following in your terminal:
+
+```
+[28/Jul/2021 09:11:13] "GET /accounts/create_order/ HTTP/1.1" 200 3032
+Printing POST: <QueryDict: {'csrfmiddlewaretoken': ['4QswsavIf8fEb96xK5St9ncmAWM9vbheZRQFKh7G64GfLsB1s7M3dcUOOhJxq5UU'], 'customer': ['1'], 'product': ['1'], 'status': ['Pending'], 'Submit': ['Submit Query']}>
+[28/Jul/2021 09:11:17] "POST /accounts/create_order/ HTTP/1.1" 200 3032
+
+```
+
+
 
 
 
