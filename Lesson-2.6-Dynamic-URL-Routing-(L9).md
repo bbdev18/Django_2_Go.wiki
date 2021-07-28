@@ -373,6 +373,8 @@ class = "btn btn-sm btn-info"
 class = "btn btn-sm btn-danger"
 ```
 
+Notice if you hover over the view you see the customer id using the dynamic url.
+![image](https://user-images.githubusercontent.com/63326895/127292733-861d9a5f-b281-481c-970d-adffda4a973a.png)
 
 
 ***
