@@ -1,3 +1,5 @@
+## Register and Login Pages
+
 1. In `views.py` add:
 
 ```python
