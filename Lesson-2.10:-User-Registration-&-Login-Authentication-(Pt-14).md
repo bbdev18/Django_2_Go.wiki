@@ -266,7 +266,7 @@ https://jsfiddle.net/ivanov11/hzf0jxLg/
 				   		</div>
 					</form>
 				</div>
-		
+		                {{form.errors}}
 				<div class="mt-4">
 					<div class="d-flex justify-content-center links">
 						Already have an account? <a href="{% url 'login' %}" class="ml-2">Login</a>
@@ -298,6 +298,8 @@ https://jsfiddle.net/ivanov11/hzf0jxLg/
 
 
 ```
+
+![image](https://user-images.githubusercontent.com/63326895/127477818-c7ac9ed0-3666-4e40-af78-692425602883.png)
 
 11. Now for the login page:
 
@@ -429,6 +431,9 @@ https://jsfiddle.net/ivanov11/dghm5cu7/
 
 ```
 
+![image](https://user-images.githubusercontent.com/63326895/127477723-ddce6ecc-13e7-4a50-a934-e5cc1137321a.png)
+
+
 12. Now let us redirect the user from the register page in `views.py`:
 
 ```python
@@ -445,4 +450,52 @@ def registerPage(request):
     return render(request, 'accounts/register.html', context)
 ```
 
-13. Now how do we show user errors when registering
+13. Let us show a flash message (one-time message to template), in `views.py` add this import:
+
+```python
+from django.contrib import messages
+```
+
+14. Then update the `registerPage` function in `views.py`:
+
+Note you do not need to put messages into context
+
+```python
+def registerPage(request):
+    form = CreateUserForm()
+
+    if request.method == 'POST':
+        form = CreateUserForm(request.POST)
+        if form.is_valid():
+            form.save()
+            user = form.cleaned_data.get('username')
+            messages.success(request,'Account was created for ' + user)
+            return redirect('login')
+
+    context = {'form':form}
+    return render(request, 'accounts/register.html', context)
+```
+
+15. In `login.html` show the messages which are automatically available
+```html
+				</div>
+
+				{% for message in messages %}
+					<p id="messages">{{message}}</p>
+				{% endfor %}
+		
+				<div class="mt-4">
+					<div class="d-flex justify-content-center links">
+						Don't have an account? <a href="{% url 'register' %}" class="ml-2">Sign Up</a>
+					</div>
+			
+				</div>
+```
+
+
+***
+
+## Login Authentication
+
+
+
