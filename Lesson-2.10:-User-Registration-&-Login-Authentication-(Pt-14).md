@@ -498,6 +498,171 @@ def registerPage(request):
 ***
 
 ## Login Authentication
+1. In `login.html` add `csrf_token`:
+
+```html
+<div class="d-flex justify-content-center form_container">
+					<form method="POST" action="">
+						{% csrf_token %}
+						<div class="input-group mb-3">
+```
+
+2. In `views.py` add import:
+```python
+from django.contrib.auth import authenticate, login, logout 
+```
+
+3. In `loginPage` update:
+
+```python
+def loginPage(request):
+
+    if request.method == 'POST':
+        username = request.POST.get('username')
+        #var username comes from html <input>
+        password = request.POST.get('password')
+        #var password comes from html <input>
+        # must add csrf_token as any data that you 'get' needs csrf_token
+
+        user = authenticate(request, username=username, password=password)
+
+        if user is not None:
+            login(request, user)
+            return redirect('home')
+        else:
+            messages.info(request, 'Username or Password is incorrect')
+    context = {}
+    return render(request, 'accounts/login.html', context)
+```
 
 
+4. Now let us add logout in `views.py` add under `loginUser`:
 
+```python
+def logoutUser(request):
+    logout(request)
+    return redirect('login')
+
+```
+
+5. In `urls.py` add:
+
+```python
+path('logout/', views.logoutUser, name='logout'),
+```
+
+6. In `navbar.html` add username and logout feature:
+
+Note you do not need to send `{{request.user}}` to html its automatically avaialble 
+
+```html
+
+<style>
+  .hello-msg{
+font-size: 18px;
+color: #fff;
+margin-right: 20px;
+
+  }
+
+</style>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#">Navbar</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav">
+      <li class="nav-item active">
+        <a class="nav-link" href="{% url 'home' %}">Dashboard</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="{% url 'products' %}">Products</a>
+      </li>
+    </ul>
+  </div>
+
+  <span class="hello-msg">Hello, {{request.user}} </span>
+  <span ><a class="hello-msg" href="{% url 'logout' %}">Logout</a></span>
+</nav>
+
+
+```
+
+![image](https://user-images.githubusercontent.com/63326895/127480925-b7f1889a-c7c1-48c1-ad47-b28dc3bb0fdc.png)
+
+7. Let us restrict users, this is usually done via middleware, we will do this manually. In `views.py` add:
+
+```python
+from django.contrib.auth.decorators import login_required
+```
+
+Then under every view add:
+```python
+@login_required(login_url='login')
+def home(request):
+
+@login_required(login_url='login')
+def products(request):
+
+@login_required(login_url='login')
+def customer(request, pk_test):
+
+@login_required(login_url='login')
+# pass in primary key of customer
+def createOrder(request,pk):
+
+@login_required(login_url='login')
+def updateOrder(request, pk):
+
+@login_required(login_url='login')
+def deleteOrder(request, pk):
+```
+
+8. Now let us restrict a user from going to register or login page, update as follows:
+
+We are just checking if user is authenticated then just redirect to home
+```python
+def registerPage(request):
+
+    if request.user.is_authenticated:
+        return redirect('home')
+    else:   
+        form = CreateUserForm()
+
+        if request.method == 'POST':
+            form = CreateUserForm(request.POST)
+            if form.is_valid():
+                form.save()
+                user = form.cleaned_data.get('username')
+                messages.success(request,'Account was created for ' + user)
+                return redirect('login')
+
+        context = {'form':form}
+        return render(request, 'accounts/register.html', context)
+
+def loginPage(request):
+
+    if request.user.is_authenticated:
+        return redirect('home')
+    else: 
+
+        if request.method == 'POST':
+            username = request.POST.get('username')
+            #var username comes from html <input>
+            password = request.POST.get('password')
+            #var password comes from html <input>
+            # must add csrf_token as any data that you 'get' needs csrf_token
+
+            user = authenticate(request, username=username, password=password)
+
+            if user is not None:
+                login(request, user)
+                return redirect('home')
+            else:
+                messages.info(request, 'Username or Password is incorrect')
+
+        context = {}
+        return render(request, 'accounts/login.html', context)
+```
