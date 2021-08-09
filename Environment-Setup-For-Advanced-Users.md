@@ -1,3 +1,20 @@
+# Specific Ports:
+
+If you want a specific port use: `python manage.py runserver 80`
+
+Further side note, if you want any IP address (or unique one):
+
+`sudo python manage.py runserver 0.0.0.0:80`
+
+and in `settings.py`
+
+`ALLOWED_HOSTS = ['*']`
+
+See this reference:
+
+https://www.quora.com/How-can-I-change-the-default-Django-address-127-0-0-1-8080-to-my-own-IP-address
+
+
 # Pin your dependencies	
 
 ```
