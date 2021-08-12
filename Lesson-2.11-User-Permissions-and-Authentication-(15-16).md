@@ -5,7 +5,37 @@
 {% block content %}
 {%  include 'accounts/status.html' %}
 
-<h3>User Profile</h3>
+<div class="row">
+	<div class="col-md">
+		<div class="card card-body">
+			<table class="table table-sm">
+				<tr>
+					<th>Product</th>
+					<th>Note</th>
+					<th>Date Orderd</th>
+					<th>Status</th>
+
+				</tr>
+
+				{% for order in orders %}
+				<tr>
+
+					<td>{{order.product}}</td> 
+					<!-- or order.product.name -->
+					<td>{{order.note}}</td> 
+					<td>{{order.date_created}}</td> 
+					<td>{{order.status}}</td>
+
+
+				</tr>
+				{% endfor %}
+			</table>
+		</div>
+	</div>
+</div>
+
+
+
 
 {% endblock content %}
 ```
@@ -14,7 +44,29 @@
 path('user/', views.userPage, name='user-page'),
 ```
 
-2. Create file called `decorators.py`:
+2. Add user 1-1 field in `models.py`:
+
+```python
+from django.db import models
+from django.contrib import admin
+from django.contrib.auth.models import User
+
+# Create your models here.
+class Customer(models.Model):
+    user = models.OneToOneField(User,null=True,on_delete=models.CASCADE)
+    name = models.CharField(max_length=200, null=True)
+    phone = models.CharField(max_length=200, null=True)
+    email = models.CharField(max_length=200, null=True)
+    date_created = models.DateTimeField(auto_now_add=True, null=True)
+
+    def __str__(self):
+        return self.name
+
+```
+
+Run migrations and add John - user5 in admin page
+
+3. Create file called `decorators.py`:
 
 ```python
 from django.http import HttpResponse
@@ -63,7 +115,7 @@ def admin_only(view_func):
 	return wrapper_function
 ```
 
-3. In `views.py` update `is_authenticated` with decorators:
+3. In `views.py` update `is_authenticated` with decorators and add user creation to be added to a group:
 
 ```python
 from django.shortcuts import render, redirect
@@ -100,6 +152,7 @@ def registerPage(request):
             # automatically adds user to a group
             group = Group.objects.get(name='customer')
             user.groups.add(group)
+            # automatically add user to customer
             Customer.objects.create(
                 user=user,
                 name=user.username,
@@ -152,8 +205,17 @@ def home(request):
 
     return render(request, 'accounts/dashboard.html', context)
 
+@login_required(login_url='login')
+@allowed_users(allowed_rules=['customer'])
 def userPage(request):
-    context = {}
+    orders = request.user.customer.order_set.all()
+    total_orders = orders.count()
+    delivered = orders.filter(status='Delivered').count()
+    pending = orders.filter(status='Pending').count()
+    print('ORDERS',orders)
+    context = {'orders':orders,
+        'total_orders':total_orders,'delivered':delivered,
+    'pending':pending }
     return render(request, 'accounts/user.html',context)
 
 @login_required(login_url='login')
