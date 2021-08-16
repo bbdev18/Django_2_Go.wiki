@@ -1,3 +1,6 @@
+See lesson on forms for printing to terminal:
+https://github.com/bbdev18/Django_2_Go/wiki/Lesson-2.11-User-Permissions-and-Authentication-(15-and-16)
+
 https://simpleisbetterthancomplex.com/article/2017/08/19/how-to-render-django-form-manually.html
 
 https://www.geeksforgeeks.org/booleanfield-django-forms/
